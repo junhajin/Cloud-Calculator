@@ -1,5 +1,3 @@
-package calculator;
-
 import java.io.*;
 import java.net.*;
 import java.util.Scanner;
@@ -64,4 +62,5 @@ public class client {
             System.err.println("Client communication error: " + e.getMessage());
         }
     }
+
 }
